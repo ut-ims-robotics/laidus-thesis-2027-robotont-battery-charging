@@ -1,0 +1,152 @@
+(footprint "IND-FXL1040-4R7-M"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 6.2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5cc250d0-1c45-423c-826c-e5694b245014")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "IND-FXL1040-4R7-M"
+		(at 0 7.1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3cab1918-2579-4076-a710-0196ac92ae74")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b1b6961d-67a8-4a73-88b8-0f025fb16a93")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "64e38e94-5f6e-4468-83a8-e764d8fe1bb3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.8 -5)
+		(end -5.8 -2.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "13871507-961d-43f8-97e5-02a176a42487")
+	)
+	(fp_line
+		(start -5.8 -5)
+		(end 5.8 -5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9a377df6-e358-4984-97e1-4ddd51ee9b67")
+	)
+	(fp_line
+		(start -5.8 2.2)
+		(end -5.8 5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d320c3da-25f0-42e8-9c0b-8f946c902ef7")
+	)
+	(fp_line
+		(start 5.8 -5)
+		(end 5.8 -2.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1cd9e824-5f47-43e3-a44e-104eebf5e748")
+	)
+	(fp_line
+		(start 5.8 2.2)
+		(end 5.8 5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8dbfc4c1-caa3-4b09-8a91-556b45d08ca0")
+	)
+	(fp_line
+		(start 5.8 5)
+		(end -5.8 5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a03b6811-1cd1-423f-af22-8a6c6bb39096")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 8.6 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "56085cff-3baa-4226-a2e6-17512cfdac3d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -4.8 0)
+		(size 4.2 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "abb0ac28-9145-4446-98d5-e8c07213f8fc")
+	)
+	(pad "2" smd roundrect
+		(at 4.8 0)
+		(size 4.2 4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "75508128-8b9c-45dc-ac60-3e0da004d433")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/IND-FXL1040 v5.step"
+		(offset
+			(xyz 0 -0.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
