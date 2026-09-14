@@ -1181,6 +1181,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:FerriteBead"
 			(pin_numbers
 				(hide yes)
@@ -5441,7 +5607,7 @@
 	)
 	(text "USB-c PD 20V/15V"
 		(exclude_from_sim no)
-		(at 291.592 161.29 0)
+		(at 320.548 153.416 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -5627,7 +5793,7 @@
 		(uuid "244309e6-4bcc-4f06-9a71-fc3ed488bc62")
 	)
 	(junction
-		(at 320.04 233.68)
+		(at 332.74 232.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2a56402e-40a5-427f-83c8-b86d826e9db1")
@@ -5909,6 +6075,12 @@
 		(uuid "a1e7c4d4-921b-437b-a05d-97b0095642dc")
 	)
 	(junction
+		(at 281.94 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a2785597-33cd-46e1-a084-45345a55d481")
+	)
+	(junction
 		(at 316.23 201.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5949,12 +6121,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c17a2a4d-04c7-44ad-a061-847ab2e2a013")
-	)
-	(junction
-		(at 279.4 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c3d6447f-4e83-41ad-9d3d-f16dd458a7f9")
 	)
 	(junction
 		(at 133.35 48.26)
@@ -6077,7 +6243,7 @@
 		(uuid "ff6fe2a7-60e7-5eca-a9a4-eaf9140f4070")
 	)
 	(no_connect
-		(at 308.61 236.22)
+		(at 321.31 234.95)
 		(uuid "0d89d4e9-ef95-4f1a-bf13-3083889b9aa7")
 	)
 	(no_connect
@@ -6482,7 +6648,7 @@
 	)
 	(wire
 		(pts
-			(xy 320.04 233.68) (xy 308.61 233.68)
+			(xy 332.74 232.41) (xy 321.31 232.41)
 		)
 		(stroke
 			(width 0)
@@ -6539,6 +6705,16 @@
 			(type default)
 		)
 		(uuid "24f7126a-b4cd-4d6c-b1db-2192a1d4a386")
+	)
+	(wire
+		(pts
+			(xy 281.94 167.64) (xy 302.26 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "256b0289-fedd-49c7-93d5-07dc439a2335")
 	)
 	(wire
 		(pts
@@ -6629,16 +6805,6 @@
 			(type default)
 		)
 		(uuid "2ad47212-310d-4ecb-8a67-d54fe2960266")
-	)
-	(wire
-		(pts
-			(xy 279.4 167.64) (xy 302.26 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2beebd48-a749-4d8a-8b2b-40272ed999be")
 	)
 	(wire
 		(pts
@@ -7182,7 +7348,7 @@
 	)
 	(polyline
 		(pts
-			(xy 233.68 156.21) (xy 233.68 214.63)
+			(xy 233.68 148.59) (xy 233.68 214.63)
 		)
 		(stroke
 			(width 0)
@@ -7399,16 +7565,6 @@
 			(type default)
 		)
 		(uuid "6905fe7c-32a6-4d99-9683-1676af631f26")
-	)
-	(wire
-		(pts
-			(xy 279.4 165.1) (xy 279.4 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69a813fb-f975-4469-b088-99044f49cc14")
 	)
 	(wire
 		(pts
@@ -7642,7 +7798,7 @@
 	)
 	(polyline
 		(pts
-			(xy 233.68 156.21) (xy 400.05 156.21)
+			(xy 233.68 148.59) (xy 400.05 148.59)
 		)
 		(stroke
 			(width 0)
@@ -7749,6 +7905,16 @@
 			(type default)
 		)
 		(uuid "85b89d84-4346-458f-837a-dfbc99cb7fe0")
+	)
+	(wire
+		(pts
+			(xy 276.86 167.64) (xy 281.94 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85eb38c6-a4cb-484e-992f-88302c5cca4c")
 	)
 	(wire
 		(pts
@@ -7932,16 +8098,6 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 233.68) (xy 281.94 234.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "996a2930-ac6f-49e9-80d3-5b694b6090c2")
-	)
-	(wire
-		(pts
 			(xy 110.49 193.04) (xy 110.49 196.85)
 		)
 		(stroke
@@ -8092,7 +8248,7 @@
 	)
 	(polyline
 		(pts
-			(xy 400.05 156.21) (xy 400.05 214.376)
+			(xy 400.05 148.59) (xy 400.05 214.376)
 		)
 		(stroke
 			(width 0)
@@ -8342,7 +8498,7 @@
 	)
 	(wire
 		(pts
-			(xy 320.04 229.87) (xy 320.04 233.68)
+			(xy 332.74 228.6) (xy 332.74 232.41)
 		)
 		(stroke
 			(width 0)
@@ -8519,6 +8675,16 @@
 			(type default)
 		)
 		(uuid "d1a82b7e-b052-4c53-b62d-126cfc6221cb")
+	)
+	(wire
+		(pts
+			(xy 281.94 226.06) (xy 281.94 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d20c969d-bd14-4a52-9a0f-bd3835c9f7ae")
 	)
 	(wire
 		(pts
@@ -8852,16 +9018,6 @@
 	)
 	(wire
 		(pts
-			(xy 279.4 167.64) (xy 276.86 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f80b94d8-f5b8-4f42-b838-038ce2b845dd")
-	)
-	(wire
-		(pts
 			(xy 77.47 196.85) (xy 81.28 196.85)
 		)
 		(stroke
@@ -8912,7 +9068,7 @@
 	)
 	(wire
 		(pts
-			(xy 308.61 241.3) (xy 308.61 238.76)
+			(xy 321.31 240.03) (xy 321.31 237.49)
 		)
 		(stroke
 			(width 0)
@@ -9825,7 +9981,7 @@
 	)
 	(symbol
 		(lib_id "power:VAA")
-		(at 281.94 233.68 0)
+		(at 281.94 226.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9836,7 +9992,7 @@
 		(fields_autoplaced yes)
 		(uuid "1cf909d5-4d94-4386-b9c5-4a82c4bd0d05")
 		(property "Reference" "#PWR022"
-			(at 281.94 237.49 0)
+			(at 281.94 229.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9847,7 +10003,7 @@
 			)
 		)
 		(property "Value" "VIN"
-			(at 281.94 228.6 0)
+			(at 281.94 220.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9857,7 +10013,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 281.94 233.68 0)
+			(at 281.94 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9868,7 +10024,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 281.94 233.68 0)
+			(at 281.94 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9879,7 +10035,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VAA\""
-			(at 281.94 233.68 0)
+			(at 281.94 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11256,7 +11412,7 @@
 	)
 	(symbol
 		(lib_id "power:VAA")
-		(at 279.4 165.1 0)
+		(at 281.94 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11267,7 +11423,7 @@
 		(fields_autoplaced yes)
 		(uuid "3ba335e7-ace4-4c9f-bdbf-8153ee2889d8")
 		(property "Reference" "#PWR014"
-			(at 279.4 168.91 0)
+			(at 281.94 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11278,7 +11434,7 @@
 			)
 		)
 		(property "Value" "VIN"
-			(at 279.4 160.02 0)
+			(at 281.94 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11288,7 +11444,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 279.4 165.1 0)
+			(at 281.94 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11299,7 +11455,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 279.4 165.1 0)
+			(at 281.94 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11310,7 +11466,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VAA\""
-			(at 279.4 165.1 0)
+			(at 281.94 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13053,7 +13209,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 320.04 237.49 0)
+		(at 332.74 236.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13064,7 +13220,7 @@
 		(fields_autoplaced yes)
 		(uuid "57210a3a-9fd5-4e4c-a92b-9b0311809315")
 		(property "Reference" "C31"
-			(at 323.7484 236.2199 0)
+			(at 336.4484 234.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13075,7 +13231,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 323.7484 238.7599 0)
+			(at 336.4484 237.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13086,7 +13242,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 321.0052 241.3 0)
+			(at 333.7052 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13097,7 +13253,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/1810221112_Samsung-Electro-Mechanics-CL31A106KBHNNNE_C13585.pdf"
-			(at 320.04 237.49 0)
+			(at 332.74 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13108,7 +13264,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 320.04 237.49 0)
+			(at 332.74 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13119,7 +13275,7 @@
 			)
 		)
 		(property "LCSC Part" "C13585"
-			(at 320.04 237.49 0)
+			(at 332.74 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13241,7 +13397,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 308.61 241.3 0)
+		(at 321.31 240.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13252,7 +13408,7 @@
 		(fields_autoplaced yes)
 		(uuid "5b9b75eb-e9c1-4ffc-900c-4b155972a370")
 		(property "Reference" "#PWR025"
-			(at 308.61 247.65 0)
+			(at 321.31 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13263,7 +13419,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 308.61 246.38 0)
+			(at 321.31 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13273,7 +13429,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 308.61 241.3 0)
+			(at 321.31 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13284,7 +13440,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 308.61 241.3 0)
+			(at 321.31 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13295,7 +13451,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 308.61 241.3 0)
+			(at 321.31 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13692,6 +13848,99 @@
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
 					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 281.94 163.83 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "67710b70-97b6-4990-91fb-fae0acebe697")
+		(property "Reference" "D1"
+			(at 284.48 162.2424 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SDT5A60SA-13"
+			(at 284.48 164.7824 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 281.94 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/datasheet/download/SDT5A60SA.pdf"
+			(at 281.94 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 281.94 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C3024223"
+			(at 281.94 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c7318d0b-5a13-4193-a5b8-77579631aff1")
+		)
+		(pin "1"
+			(uuid "1e7cf0d5-72da-4df6-b2ec-3b2d0b5d6fb3")
+		)
+		(instances
+			(project "robotont-battery-charger"
+				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -16841,7 +17090,7 @@
 	)
 	(symbol
 		(lib_id "power:VAA")
-		(at 320.04 229.87 0)
+		(at 332.74 228.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16852,7 +17101,7 @@
 		(fields_autoplaced yes)
 		(uuid "ba03ebe4-da19-4b79-acc2-c610b41305f6")
 		(property "Reference" "#PWR021"
-			(at 320.04 233.68 0)
+			(at 332.74 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16863,7 +17112,7 @@
 			)
 		)
 		(property "Value" "VIN_LOW"
-			(at 320.04 224.79 0)
+			(at 332.74 223.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16873,7 +17122,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 320.04 229.87 0)
+			(at 332.74 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16884,7 +17133,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 320.04 229.87 0)
+			(at 332.74 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16895,7 +17144,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VAA\""
-			(at 320.04 229.87 0)
+			(at 332.74 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17719,6 +17968,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 281.94 231.14 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cb5d93f3-89dc-46e7-9a13-01a635e2e95c")
+		(property "Reference" "D2"
+			(at 284.48 229.5524 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SDT5A60SA-13"
+			(at 284.48 232.0924 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 281.94 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/datasheet/download/SDT5A60SA.pdf"
+			(at 281.94 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 281.94 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C3024223"
+			(at 281.94 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b50c832f-0e36-407d-af1a-680ae602c161")
+		)
+		(pin "1"
+			(uuid "843c9a5b-226e-47ff-8040-91b3b26a81b3")
+		)
+		(instances
+			(project "robotont-battery-charger"
+				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 35.56 257.81 0)
 		(unit 1)
@@ -18247,7 +18589,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 303.53 236.22 0)
+		(at 316.23 234.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18257,7 +18599,7 @@
 		(dnp no)
 		(uuid "d65d052c-c098-4e6b-bbd0-28c0c7c56642")
 		(property "Reference" "J3"
-			(at 304.165 228.6 0)
+			(at 316.865 227.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18267,7 +18609,7 @@
 			)
 		)
 		(property "Value" "MR30PW-LOW_PWR_IN"
-			(at 304.1396 230.6574 0)
+			(at 316.8396 229.3874 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18277,7 +18619,7 @@
 			)
 		)
 		(property "Footprint" "robotont-charger:AMASS_MR30PW-M_1x03_P3.50mm_Horizontal"
-			(at 303.53 236.22 0)
+			(at 316.23 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18288,7 +18630,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 303.53 236.22 0)
+			(at 316.23 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18299,7 +18641,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 303.53 236.22 0)
+			(at 316.23 234.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18501,7 +18843,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 320.04 241.3 0)
+		(at 332.74 240.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18512,7 +18854,7 @@
 		(fields_autoplaced yes)
 		(uuid "dced1f51-b3f5-4e2f-bbe9-dba148f34170")
 		(property "Reference" "#PWR026"
-			(at 320.04 247.65 0)
+			(at 332.74 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18523,7 +18865,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 320.04 246.38 0)
+			(at 332.74 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18533,7 +18875,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 320.04 241.3 0)
+			(at 332.74 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18544,7 +18886,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 320.04 241.3 0)
+			(at 332.74 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18555,7 +18897,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 320.04 241.3 0)
+			(at 332.74 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
