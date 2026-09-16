@@ -5781,6 +5781,12 @@
 		(uuid "214b5db1-28a0-4ca9-9167-cd09ea2adf73")
 	)
 	(junction
+		(at 196.85 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "220d12fe-8ddb-4f85-b0fd-8c78fa439c12")
+	)
+	(junction
 		(at 299.72 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5907,6 +5913,12 @@
 		(uuid "61479c8f-6380-42d5-9e58-a6839efc1af7")
 	)
 	(junction
+		(at 229.87 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "64b93b4b-d1e6-467c-ab0e-4db748597bd0")
+	)
+	(junction
 		(at 299.72 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5953,6 +5965,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "68a49809-ec57-4588-a920-60cc2c2de7e9")
+	)
+	(junction
+		(at 196.85 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6c4d9f58-392d-4cda-b3e9-27f413ed68d9")
 	)
 	(junction
 		(at 40.64 245.11)
@@ -6051,6 +6069,12 @@
 		(uuid "9d208987-15a5-4191-9318-2b5a975e97c1")
 	)
 	(junction
+		(at 280.67 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9df2fa0f-dcf6-4ec0-8208-e2a13dd95b89")
+	)
+	(junction
 		(at 22.86 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6079,6 +6103,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a2785597-33cd-46e1-a084-45345a55d481")
+	)
+	(junction
+		(at 250.19 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a5f453da-dbe8-4cd8-bc68-1f331149bce4")
 	)
 	(junction
 		(at 316.23 201.93)
@@ -6135,16 +6165,22 @@
 		(uuid "c46a1f5f-920c-4b86-b0a1-21474e19d848")
 	)
 	(junction
-		(at 270.51 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c589c1d9-2618-42f3-99b4-342d186c8ffc")
-	)
-	(junction
 		(at 307.34 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ca0c8a92-6296-4dc4-887c-638453fd9bd6")
+	)
+	(junction
+		(at 261.62 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce37abee-b9f3-4d27-ab86-e1ce23af365f")
+	)
+	(junction
+		(at 218.44 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf017f75-c1ee-4579-a937-f66f86ef3ac3")
 	)
 	(junction
 		(at 308.61 167.64)
@@ -6385,6 +6421,10 @@
 	(no_connect
 		(at 361.95 171.45)
 		(uuid "ee5e3bf7-513b-4e02-8178-0944bdffa613")
+	)
+	(no_connect
+		(at 78.74 257.81)
+		(uuid "f15dcf61-3494-4cd4-bb6c-efc095882cc4")
 	)
 	(no_connect
 		(at 77.47 158.75)
@@ -6638,6 +6678,16 @@
 	)
 	(wire
 		(pts
+			(xy 218.44 30.48) (xy 218.44 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c0f85e6-7331-4a78-9103-911da947ec89")
+	)
+	(wire
+		(pts
 			(xy 270.51 60.96) (xy 337.82 60.96)
 		)
 		(stroke
@@ -6668,7 +6718,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 43.18) (xy 250.19 43.18)
+			(xy 251.46 43.18) (xy 250.19 43.18)
 		)
 		(stroke
 			(width 0)
@@ -6778,6 +6828,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 43.18) (xy 218.44 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2968ead5-4aec-40f5-8bb0-f9371c35e06b")
+	)
+	(wire
+		(pts
 			(xy 22.86 87.63) (xy 22.86 97.79)
 		)
 		(stroke
@@ -6845,6 +6905,16 @@
 			(type default)
 		)
 		(uuid "2e49a21f-2c19-4238-83ce-4a69ebec4601")
+	)
+	(wire
+		(pts
+			(xy 261.62 30.48) (xy 261.62 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f79d4c0-e981-4d16-9dc0-cbea5934e885")
 	)
 	(polyline
 		(pts
@@ -6915,6 +6985,16 @@
 			(type default)
 		)
 		(uuid "35393f24-61a5-5a82-8fe8-124e14f0dda6")
+	)
+	(wire
+		(pts
+			(xy 261.62 41.91) (xy 261.62 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3588c50c-2526-47ef-9f73-fa4b639daa87")
 	)
 	(wire
 		(pts
@@ -7338,6 +7418,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 69.85) (xy 196.85 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53999c14-b474-42bb-90aa-af157c72e587")
+	)
+	(wire
+		(pts
 			(xy 361.95 190.5) (xy 384.81 190.5)
 		)
 		(stroke
@@ -7588,6 +7678,16 @@
 	)
 	(wire
 		(pts
+			(xy 280.67 38.1) (xy 287.02 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d630c2b-fe76-47a1-9622-47383f0fb167")
+	)
+	(wire
+		(pts
 			(xy 106.68 156.21) (xy 92.71 156.21)
 		)
 		(stroke
@@ -7595,16 +7695,6 @@
 			(type default)
 		)
 		(uuid "6d6597b3-61b2-461c-b3f2-ad2c52143bc0")
-	)
-	(wire
-		(pts
-			(xy 274.32 38.1) (xy 287.02 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d999ad4-6a24-48da-9dd6-3f7be623689b")
 	)
 	(wire
 		(pts
@@ -7618,7 +7708,7 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 43.18) (xy 229.87 43.18)
+			(xy 228.6 43.18) (xy 229.87 43.18)
 		)
 		(stroke
 			(width 0)
@@ -8106,6 +8196,16 @@
 		)
 		(uuid "9a688532-c2ad-42fc-860e-3eb611e5957d")
 	)
+	(wire
+		(pts
+			(xy 218.44 40.64) (xy 218.44 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b4a7840-8c2d-4845-b5ab-a4aad7aa02a5")
+	)
 	(polyline
 		(pts
 			(xy 181.61 281.686) (xy 15.24 281.94)
@@ -8135,6 +8235,16 @@
 			(type default)
 		)
 		(uuid "9d517cf9-cf84-4985-8754-79ce9adc9d6e")
+	)
+	(wire
+		(pts
+			(xy 250.19 30.48) (xy 254 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9da7a11f-cc36-447e-9be9-e2ae67c668b9")
 	)
 	(wire
 		(pts
@@ -8938,7 +9048,17 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 38.1) (xy 274.32 38.1)
+			(xy 259.08 43.18) (xy 261.62 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed3e7db3-67d3-4cf8-aa9d-588a117a3da3")
+	)
+	(wire
+		(pts
+			(xy 270.51 38.1) (xy 280.67 38.1)
 		)
 		(stroke
 			(width 0)
@@ -8955,6 +9075,16 @@
 			(type default)
 		)
 		(uuid "edc6644e-09c0-44b5-9776-47d2f6964004")
+	)
+	(wire
+		(pts
+			(xy 185.42 77.47) (xy 196.85 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ede45a52-53f2-4e66-a1fb-5db38ab0e7ce")
 	)
 	(wire
 		(pts
@@ -8985,6 +9115,16 @@
 			(type default)
 		)
 		(uuid "f17c245d-5985-4125-8f26-3d4db5252ab0")
+	)
+	(wire
+		(pts
+			(xy 226.06 30.48) (xy 229.87 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f27e6712-4ff2-4f6f-8e47-5d85b88c2c84")
 	)
 	(wire
 		(pts
@@ -9456,7 +9596,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "04fc0df9-b242-4354-8599-b95e4b6a7c45")
-		(property "Reference" "C5"
+		(property "Reference" "C7"
 			(at 179.07 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9531,7 +9671,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C5")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -9548,7 +9688,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0affa87d-2869-4c02-a678-c49f12d291c9")
-		(property "Reference" "R21"
+		(property "Reference" "R23"
 			(at 217.17 244.475 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9621,7 +9761,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R21")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -9717,7 +9857,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1391fdb4-802f-4419-b28d-f07a40ebb0b5")
-		(property "Reference" "C4"
+		(property "Reference" "C6"
 			(at 167.64 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9792,7 +9932,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C4")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -9887,7 +10027,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "16ac4e20-d0ea-44a8-bd08-647133d20e4e")
-		(property "Reference" "C2"
+		(property "Reference" "C4"
 			(at 252.73 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9973,7 +10113,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C2")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -9991,7 +10131,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1cf909d5-4d94-4386-b9c5-4a82c4bd0d05")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR021"
 			(at 281.94 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -10051,7 +10191,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "#PWR022")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -10346,7 +10486,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29bf0e0f-7d89-43b3-8e76-6c6c9ff738ba")
-		(property "Reference" "C9"
+		(property "Reference" "C11"
 			(at 280.67 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10421,7 +10561,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C9")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -10518,7 +10658,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2afa9bd8-0d42-4658-80f5-88c6c8a301ee")
-		(property "Reference" "C23"
+		(property "Reference" "C26"
 			(at 29.845 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10593,7 +10733,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C23")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -10612,7 +10752,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2be31228-ca65-40b4-9d81-4800391a616d")
-		(property "Reference" "C30"
+		(property "Reference" "C33"
 			(at 381.635 198.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10687,7 +10827,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C30")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -10704,7 +10844,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ed147d7-5401-4659-a082-de9e08325377")
-		(property "Reference" "C32"
+		(property "Reference" "C35"
 			(at 110.49 248.92 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10777,7 +10917,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C32")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -10794,7 +10934,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34bd83c8-e9fe-53ab-ba5a-b6c9bfb7127e")
-		(property "Reference" "R12"
+		(property "Reference" "R14"
 			(at 314.96 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10880,7 +11020,110 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R12")
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 261.62 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "366a800c-d69f-4cf3-be1a-066c04b3df7c")
+		(property "Reference" "R5"
+			(at 263.906 40.64 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2"
+			(at 266.446 40.64 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 261.62 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C322118.pdf"
+			(at 261.62 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 261.62 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C322118"
+			(at 261.62 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1%"
+			(at 261.62 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "466e2f35-9d55-45ea-a897-496767f1dddd")
+		)
+		(pin "2"
+			(uuid "69b02a46-4b35-4b40-8a21-e15a3a1e7091")
+		)
+		(instances
+			(project "robotont-battery-charger"
+				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -10898,7 +11141,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "36d1a0ad-59f0-468d-95e4-f9b5c1bafa1c")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR012"
 			(at 34.29 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -10958,7 +11201,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "#PWR011")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -11137,7 +11380,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a8b1e92-269a-40f3-b227-a268094d2133")
-		(property "Reference" "R19"
+		(property "Reference" "R21"
 			(at 116.84 199.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11210,7 +11453,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R19")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -11227,7 +11470,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b272999-fc69-4546-ada3-ef34d788ceb4")
-		(property "Reference" "R11"
+		(property "Reference" "R13"
 			(at 303.53 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11313,7 +11556,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R11")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -11497,7 +11740,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "3d35c0ac-1cbf-45f0-bde8-d39ff4ad6bbb")
 		(property "Reference" "J4"
 			(at 203.835 226.695 0)
@@ -11771,7 +12014,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "468571f0-e1a4-44a0-89dc-4fe018415aab")
-		(property "Reference" "C20"
+		(property "Reference" "C22"
 			(at 133.858 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11846,7 +12089,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C20")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -11941,7 +12184,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47769469-2579-4c9a-95b3-531ad3253324")
-		(property "Reference" "C7"
+		(property "Reference" "C9"
 			(at 204.47 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12016,7 +12259,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C7")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -12207,6 +12450,110 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 222.25 30.48 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "4b8f3e0f-9490-4d32-9e9b-5e55d7cd6c3a")
+		(property "Reference" "C1"
+			(at 223.52 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47nF"
+			(at 220.98 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 222.25 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C272875.pdf"
+			(at 222.25 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 222.25 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C272875"
+			(at 222.25 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "50V X7R"
+			(at 222.25 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "486b4bfc-ea3b-47a8-8524-608d7c476658")
+		)
+		(pin "2"
+			(uuid "c45a7f46-e606-43be-94b4-8a12611c774a")
+		)
+		(instances
+			(project "robotont-battery-charger"
+				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 367.03 241.3 180)
 		(unit 1)
@@ -12215,7 +12562,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "4bf0f1dc-9234-43b9-acf8-b07cfcf74425")
 		(property "Reference" "JP1"
 			(at 365.7599 238.76 90)
@@ -12299,7 +12646,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c34c04f-ad25-41ac-bd34-79f6fe244301")
-		(property "Reference" "R20"
+		(property "Reference" "R22"
 			(at 215.9 229.235 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12374,7 +12721,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R20")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -12525,7 +12872,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4dd26dca-5cf0-42b7-a72c-07b1cd2a749f")
-		(property "Reference" "R14"
+		(property "Reference" "R16"
 			(at 337.185 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12598,7 +12945,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R14")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -12616,7 +12963,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4e3b8cf5-6d93-48e3-afdf-d764b73036b6")
-		(property "Reference" "C38"
+		(property "Reference" "C41"
 			(at 62.23 256.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12691,7 +13038,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C38")
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -12709,7 +13056,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ece14a3-06db-4695-b5b4-3bfc838c5ba8")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR026"
 			(at 173.99 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -12769,7 +13116,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "#PWR024")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -12786,7 +13133,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "504229d7-51e4-45a8-b1b5-0bc457838c40")
-		(property "Reference" "R15"
+		(property "Reference" "R17"
 			(at 191.135 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12859,7 +13206,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R15")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -13126,7 +13473,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "538e2e10-33cb-47a8-950c-7da08fb5435c")
-		(property "Reference" "C11"
+		(property "Reference" "C13"
 			(at 303.53 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13201,7 +13548,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C11")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -13219,7 +13566,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "57210a3a-9fd5-4e4c-a92b-9b0311809315")
-		(property "Reference" "C31"
+		(property "Reference" "C34"
 			(at 336.4484 234.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13294,7 +13641,100 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C31")
+					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 185.42 73.66 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "58590d12-56df-4e99-a553-0bc0c6fed889")
+		(property "Reference" "C24"
+			(at 189.23 72.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 189.23 74.9299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 184.4548 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=CGA4J1X7R1E475K125AC"
+			(at 185.42 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 185.42 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C76713"
+			(at 185.42 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e707f74-5276-4bfc-a454-4916efbc63cd")
+		)
+		(pin "2"
+			(uuid "809d8096-819b-4afb-a6ab-f58cf530d40a")
+		)
+		(instances
+			(project "robotont-battery-charger"
+				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -13310,7 +13750,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "598cd77d-57e5-492a-b657-519602f301e7")
 		(property "Reference" "J1"
@@ -13407,7 +13847,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b9b75eb-e9c1-4ffc-900c-4b155972a370")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR024"
 			(at 321.31 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -13467,7 +13907,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "#PWR025")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -13484,7 +13924,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e2ff7cb-ecb8-4c37-9b01-32ae08d2c50f")
-		(property "Reference" "C26"
+		(property "Reference" "C29"
 			(at 24.13 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13559,7 +13999,110 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C26")
+					(reference "C29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 257.81 30.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "5ecc7d8b-4d50-4b1e-ac02-791c74daeba9")
+		(property "Reference" "C2"
+			(at 256.54 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47nF"
+			(at 259.08 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 257.81 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C272875.pdf"
+			(at 257.81 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 257.81 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C272875"
+			(at 257.81 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "50V X7R"
+			(at 257.81 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8fd7a81b-010d-47af-9635-ea94d87d7503")
+		)
+		(pin "2"
+			(uuid "7e90f411-0075-474c-a99a-6ba4113948bd")
+		)
+		(instances
+			(project "robotont-battery-charger"
+				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -13577,7 +14120,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5fe38a8e-d6a3-47b9-8836-384246ad7ccb")
-		(property "Reference" "C25"
+		(property "Reference" "C28"
 			(at 55.88 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13652,7 +14195,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C25")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -13669,7 +14212,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62db9232-bed5-4183-9763-7587aab40f5e")
-		(property "Reference" "R16"
+		(property "Reference" "R18"
 			(at 310.134 173.355 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13744,7 +14287,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R16")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -13761,7 +14304,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63e6427a-fe7b-51c3-aec0-b13ca4653d4d")
-		(property "Reference" "R10"
+		(property "Reference" "R12"
 			(at 290.83 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13847,7 +14390,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R10")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -14037,7 +14580,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6ba80024-2b1d-4e10-830b-1639f12f5c28")
-		(property "Reference" "C24"
+		(property "Reference" "C27"
 			(at 45.085 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14112,7 +14655,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C24")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -14456,7 +14999,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70b77d7d-de74-4c81-8aa8-9c4ada433766")
-		(property "Reference" "C22"
+		(property "Reference" "C25"
 			(at 200.66 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14531,7 +15074,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C22")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -14539,7 +15082,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 222.25 43.18 90)
+		(at 224.79 43.18 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14548,8 +15091,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "72cdf31b-861e-55e7-a36a-540820c8da3d")
-		(property "Reference" "R7"
-			(at 224.536 40.894 90)
+		(property "Reference" "R9"
+			(at 227.076 40.894 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14560,7 +15103,7 @@
 			)
 		)
 		(property "Value" "2.2"
-			(at 224.536 38.354 90)
+			(at 227.076 38.354 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14571,7 +15114,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 222.25 43.18 0)
+			(at 224.79 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14582,7 +15125,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C322118.pdf"
-			(at 222.25 43.18 0)
+			(at 224.79 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14593,7 +15136,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 222.25 43.18 0)
+			(at 224.79 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14604,7 +15147,7 @@
 			)
 		)
 		(property "LCSC Part" "C322118"
-			(at 222.25 43.18 0)
+			(at 224.79 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14615,7 +15158,7 @@
 			)
 		)
 		(property "Rating" "1%"
-			(at 222.25 43.18 0)
+			(at 224.79 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14634,7 +15177,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R7")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -14806,7 +15349,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ee8fca4-7515-4aa6-bfd9-084f343d04e5")
-		(property "Reference" "R27"
+		(property "Reference" "R29"
 			(at 214.63 262.255 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14881,7 +15424,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R27")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -14899,7 +15442,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80159dcf-cc63-4e41-b0cb-fc84f83b4d4e")
-		(property "Reference" "C14"
+		(property "Reference" "C16"
 			(at 386.08 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14974,7 +15517,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C14")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -15147,7 +15690,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "877c191f-87eb-4c01-93f6-707835e89eec")
-		(property "Reference" "C18"
+		(property "Reference" "C20"
 			(at 355.6 45.974 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15231,7 +15774,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C18")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -15327,7 +15870,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e15ad9b-7719-46d7-8845-150c8a4eab45")
-		(property "Reference" "R5"
+		(property "Reference" "R7"
 			(at 349.25 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15402,7 +15945,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R5")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -15410,7 +15953,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 270.51 38.1 0)
+		(at 280.67 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15421,7 +15964,7 @@
 		(fields_autoplaced yes)
 		(uuid "8f173c2b-0de0-4859-94ae-e10a10036f82")
 		(property "Reference" "#FLG02"
-			(at 270.51 36.195 0)
+			(at 280.67 36.195 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15432,7 +15975,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 270.51 33.02 0)
+			(at 280.67 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15442,7 +15985,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 270.51 38.1 0)
+			(at 280.67 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15453,7 +15996,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 270.51 38.1 0)
+			(at 280.67 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15464,7 +16007,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 270.51 38.1 0)
+			(at 280.67 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15498,7 +16041,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9298db09-053e-4147-9e09-cc7fb08cda73")
-		(property "Reference" "C13"
+		(property "Reference" "C15"
 			(at 326.39 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15573,7 +16116,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C13")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -15590,7 +16133,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "92fec9c5-40be-541d-9177-7adfed25092c")
-		(property "Reference" "C16"
+		(property "Reference" "C18"
 			(at 128.27 42.164 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15674,7 +16217,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C16")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -15692,7 +16235,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9585a119-b4d8-4b23-9d0a-2ace21b5781e")
-		(property "Reference" "C12"
+		(property "Reference" "C14"
 			(at 314.96 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15767,7 +16310,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C12")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -15862,7 +16405,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "99cd1d39-5fa2-4f32-8a47-0c32fbc4a060")
-		(property "Reference" "C19"
+		(property "Reference" "C21"
 			(at 365.76 45.974 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15946,7 +16489,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C19")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -16041,7 +16584,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e821700-1e00-4733-9367-d81546fa26a0")
-		(property "Reference" "R17"
+		(property "Reference" "R19"
 			(at 97.155 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16114,7 +16657,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R17")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -16131,7 +16674,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ebdb511-5f0b-4d00-adf5-4cd595a66346")
-		(property "Reference" "R24"
+		(property "Reference" "R26"
 			(at 101.6 250.19 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16206,7 +16749,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R24")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -16224,7 +16767,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a055f1ba-ea5c-46ec-9bb6-d2ffb10bd4a8")
-		(property "Reference" "C33"
+		(property "Reference" "C36"
 			(at 140.97 255.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16299,7 +16842,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C33")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -16316,7 +16859,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a4a9b44a-3309-4671-b14e-12ad98c40d73")
-		(property "Reference" "C21"
+		(property "Reference" "C23"
 			(at 361.188 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16391,7 +16934,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C21")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -16409,7 +16952,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a50cf552-4a02-4bf5-829e-d279e5f31a14")
-		(property "Reference" "C37"
+		(property "Reference" "C40"
 			(at 50.8 256.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16484,7 +17027,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C37")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -16502,7 +17045,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "addaa31a-d51b-4493-b407-a06710289198")
-		(property "Reference" "C10"
+		(property "Reference" "C12"
 			(at 290.83 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16577,7 +17120,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C10")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -16594,7 +17137,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af5b8438-ae41-4387-a766-d705fdd52215")
-		(property "Reference" "C17"
+		(property "Reference" "C19"
 			(at 138.43 42.164 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16678,7 +17221,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C17")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -16852,7 +17395,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5fe5e81-fbdb-4852-b492-d3bf08a065d1")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR011"
 			(at 307.34 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -16912,7 +17455,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "#PWR012")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -16929,7 +17472,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b84dd6bd-b75c-4c94-97fd-59683e3b53ca")
-		(property "Reference" "R4"
+		(property "Reference" "R6"
 			(at 362.966 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17004,7 +17547,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R4")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -17100,7 +17643,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba03ebe4-da19-4b79-acc2-c610b41305f6")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR022"
 			(at 332.74 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -17160,7 +17703,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "#PWR021")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -17177,7 +17720,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb2d113e-f7b2-41ed-af08-858bc48b5700")
-		(property "Reference" "R23"
+		(property "Reference" "R25"
 			(at 128.27 252.7299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17252,7 +17795,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R23")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -17715,7 +18258,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c8485373-b4b0-457a-9344-5205985c3d91")
-		(property "Reference" "C15"
+		(property "Reference" "C17"
 			(at 398.78 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17790,7 +18333,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C15")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -17886,7 +18429,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "caf73424-2e2e-4812-81ed-553ad613ff20")
-		(property "Reference" "R6"
+		(property "Reference" "R8"
 			(at 372.11 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17961,7 +18504,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R6")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -18072,7 +18615,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ccf12844-007d-4596-be6e-8cd63147cfc1")
-		(property "Reference" "C36"
+		(property "Reference" "C39"
 			(at 39.37 256.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18147,7 +18690,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C36")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -18164,7 +18707,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cde02095-b198-4861-9090-02089d2fe5bc")
-		(property "Reference" "R26"
+		(property "Reference" "R28"
 			(at 128.27 264.1599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18239,7 +18782,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R26")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -18257,7 +18800,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ce63d212-8f5e-4fc5-b697-e6a53336acca")
-		(property "Reference" "C8"
+		(property "Reference" "C10"
 			(at 113.03 36.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18332,7 +18875,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C8")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -18596,7 +19139,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "d65d052c-c098-4e6b-bbd0-28c0c7c56642")
 		(property "Reference" "J3"
 			(at 316.865 227.33 0)
@@ -18680,7 +19223,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d76d441e-d00f-4b89-951a-ae531d9a189b")
-		(property "Reference" "R9"
+		(property "Reference" "R11"
 			(at 337.185 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18753,7 +19296,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R9")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -18768,7 +19311,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "d9400ce3-5e6d-4f4c-9afc-4b870baa9198")
 		(property "Reference" "J6"
 			(at 266.065 255.27 0)
@@ -18853,7 +19396,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dced1f51-b3f5-4e2f-bbe9-dba148f34170")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR025"
 			(at 332.74 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -18913,7 +19456,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "#PWR026")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -18932,7 +19475,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd177965-5b9c-4257-9afa-c6a56bf44ef9")
-		(property "Reference" "C29"
+		(property "Reference" "C32"
 			(at 370.205 198.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19007,7 +19550,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C29")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -19025,7 +19568,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "df63d107-fe29-4151-9863-22d6d9e26646")
-		(property "Reference" "C35"
+		(property "Reference" "C38"
 			(at 26.67 255.6509 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19111,7 +19654,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C35")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -19128,7 +19671,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e46ec4f0-4a01-4701-a7bd-a368db5e63a4")
-		(property "Reference" "R18"
+		(property "Reference" "R20"
 			(at 116.84 188.595 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19201,7 +19744,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R18")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -19219,7 +19762,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e9072018-a1ab-4c65-8780-0b6df6170c62")
-		(property "Reference" "C34"
+		(property "Reference" "C37"
 			(at 152.4 255.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19294,7 +19837,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C34")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -19311,7 +19854,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9131151-c3b3-5524-a66b-7a4567540c9c")
-		(property "Reference" "R13"
+		(property "Reference" "R15"
 			(at 325.12 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19397,7 +19940,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R13")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -19412,7 +19955,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "ea02aba8-9bb5-4d9a-929c-9e83e71f461a")
 		(property "Reference" "J5"
 			(at 266.065 229.87 0)
@@ -19575,7 +20118,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eab6e7fd-0136-4f50-9a7d-33480088f7a2")
-		(property "Reference" "C6"
+		(property "Reference" "C8"
 			(at 190.5 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19650,7 +20193,110 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C6")
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 218.44 36.83 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "ef02e1bd-626a-4e1f-9258-fd01a0af403e")
+		(property "Reference" "R4"
+			(at 216.154 34.544 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2"
+			(at 213.614 34.544 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 218.44 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C322118.pdf"
+			(at 218.44 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C322118"
+			(at 218.44 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1%"
+			(at 218.44 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "05b35225-2f45-45c6-abfb-ac5b6b6008c9")
+		)
+		(pin "2"
+			(uuid "f36292c7-54e2-407b-bf9b-d055a36c791c")
+		)
+		(instances
+			(project "robotont-battery-charger"
+				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -19667,7 +20313,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f282e507-b019-447f-ba45-6afaf9d3ac53")
-		(property "Reference" "R22"
+		(property "Reference" "R24"
 			(at 128.27 245.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19742,7 +20388,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R22")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -19759,7 +20405,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f500f6bd-d7da-4fc1-8f93-f86919f2c5a3")
-		(property "Reference" "R25"
+		(property "Reference" "R27"
 			(at 215.646 255.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19832,7 +20478,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R25")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -19850,7 +20496,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f51734e2-5247-439b-9d7e-c63109801240")
-		(property "Reference" "C3"
+		(property "Reference" "C5"
 			(at 156.21 35.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19925,7 +20571,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C3")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -19933,7 +20579,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 257.81 43.18 90)
+		(at 255.27 43.18 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19942,8 +20588,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f894dfbd-6094-5743-bd6f-7a68e200a64c")
-		(property "Reference" "R8"
-			(at 260.35 40.894 90)
+		(property "Reference" "R10"
+			(at 257.81 40.894 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19954,7 +20600,7 @@
 			)
 		)
 		(property "Value" "2.2"
-			(at 260.35 38.354 90)
+			(at 257.81 38.354 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19965,7 +20611,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 257.81 43.18 0)
+			(at 255.27 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19976,7 +20622,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C322118.pdf"
-			(at 257.81 43.18 0)
+			(at 255.27 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19987,7 +20633,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 257.81 43.18 0)
+			(at 255.27 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19998,7 +20644,7 @@
 			)
 		)
 		(property "LCSC Part" "C322118"
-			(at 257.81 43.18 0)
+			(at 255.27 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20009,7 +20655,7 @@
 			)
 		)
 		(property "Rating" "1%"
-			(at 257.81 43.18 0)
+			(at 255.27 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20028,7 +20674,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "R8")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -20045,7 +20691,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fab73c52-74a8-4247-bb3c-a7bc8006aff0")
-		(property "Reference" "C27"
+		(property "Reference" "C30"
 			(at 44.45 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20120,7 +20766,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C27")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -20217,7 +20863,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc730480-6a35-4211-af19-8511365b8c50")
-		(property "Reference" "C28"
+		(property "Reference" "C31"
 			(at 299.085 170.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20292,7 +20938,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C28")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -20310,7 +20956,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fef584b5-3f94-5e2d-a09c-5fa68e158a07")
-		(property "Reference" "C1"
+		(property "Reference" "C3"
 			(at 227.33 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20396,7 +21042,7 @@
 		(instances
 			(project "robotont-battery-charger"
 				(path "/0f8e925e-d0fc-4446-9680-7f6c83512a9c"
-					(reference "C1")
+					(reference "C3")
 					(unit 1)
 				)
 			)
