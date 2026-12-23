@@ -1,0 +1,3 @@
+[submodule "Robotont_Mainboard"]
+	path = Robotont_Mainboard
+	url = https://github.com/robotont/robotont-electronics-mainboard.git

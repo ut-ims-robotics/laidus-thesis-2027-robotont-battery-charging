@@ -5,11 +5,14 @@ See repositoorium sisaldab Joonatan Laiduse bakalaureusetöö käigus valminud a
 ## Sisu
 
 - [`Prototype_PCB/`](Prototype_PCB/) — prototüüpplaadi KiCadi skeem, trükkplaat, kohandatud sümbolid ja jalajäljed ning tootmisfailid.
+- [`Robotont_Mainboard/`](Robotont_Mainboard/) — Robotondi põhiplaadi elektroonikaprojekt kindla commit'i külge seotud Git-submodule'ina.
 - [`test_firmware_and_logs/attiny88/prototype/`](test_firmware_and_logs/attiny88/prototype/) — prototüüpplaadi ATtiny88 testpüsivara.
 - [`test_firmware_and_logs/attiny88/mainboard/`](test_firmware_and_logs/attiny88/mainboard/) — Robotondi põhiplaadi laadimiskatsete ATtiny88 testpüsivara.
 - [`test_firmware_and_logs/nano-isp/`](test_firmware_and_logs/nano-isp/) — Arduino Nano programmeerimis- ja logisild; ühendatud ACS711 vooluanduri näit lisatakse ATtiny logireale.
 - [`test_firmware_and_logs/logger/`](test_firmware_and_logs/logger/) — Windowsi jadapordi logger, mis kuvab ja salvestab ajatempliga mõõteread.
 - [`test_firmware_and_logs/logs/`](test_firmware_and_logs/logs/) — täislaadimiskatsete logid. Failide katsekonfiguratsioonid ja logiväljad on kirjas failis [`KATSETE_LOEND.txt`](test_firmware_and_logs/logs/KATSETE_LOEND.txt).
+
+Põhiplaadi failide kaasamiseks klooni repositoorium käsuga `git clone --recurse-submodules <repositooriumi-aadress>`. Kui repositoorium on juba kloonitud, käivita selles `git submodule update --init`.
 
 ## Testpüsivara kompileerimine
 
