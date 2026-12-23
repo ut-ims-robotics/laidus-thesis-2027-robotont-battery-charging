@@ -1,0 +1,72 @@
+LAADIMISKATSETE LOGID
+=====================
+Püsivara arenes katsete käigus, mistõttu kõikides logides ei ole samad parameetrid.
+
+PROTOTÜÜP
+----------
+FAIL                                  JAHUTUS        KAS VOOLU MÕÕDETI
+---------------------------------------------------------------------
+charger-COM8-20260926-143503.log      puudus         ei
+charger-COM8-20260927-141109.log      radikas peal   ei
+charger-COM8-20260928-165214.log      radikas peal   ei
+charger-COM8-20260930-113838.log      vent           ei
+charger-COM8-20261001-114802.log      vent           ei
+charger-COM8-20261103-195545.log      radikas peal   jah
+charger-COM8-20261104-115521.log      radikas peal   jah
+
+PÕHIPLAAT (alamkaust pohiplaat/)
+------------------------------
+FAIL                                  JAHUTUS        KAS VOOLU MÕÕDETI
+---------------------------------------------------------------------
+charger-COM8-20261130-210559.log      radikas peal   jah
+charger-COM8-20261201-113116.log      radikas peal   jah
+charger-COM8-20261214-160841.log      radikas peal   jah
+
+Voolu mõõdeti ainult siis, kui akujuhtme vahel oli ACS711 andur.
+
+LOGIVÄLJAD
+----------
+Väli                  Selgitus
+port                  Arvuti COM-port, millelt logi loeti.
+baud                  Nano ja arvuti jadaühenduse kiirus (bit/s).
+started               Logimise alguse aeg arvuti kella järgi.
+bq                    BQ25690 side olek: ok või offline.
+cfg                   1 = laadija seadistus õnnestus; 0 = ei õnnestunud.
+charge                disabled = laadimine on keelatud.
+state                 Laadimisfaas: off=väljas, trickle=väikese vooluga,
+                      precharge=eellaadimine, fast_cc=konstantse vooluga,
+                      taper_cv=konstantse pingega, done=lõpetatud.
+pg                    BQ25690 tuvastatud sobiv väline sisendtoide (0/1).
+usb_pd_mV             Püsivara raporteeritud USB-PD pinge (mV);
+                      mitte sõltumatu sisendpinge mõõtmine.
+usb_20v               1 = püsivara hinnangul 20 V USB-PD sisend; 0 = ei.
+V_input               Põhiplaadi püsivara tuvastatud toiteallikas.
+v_input_mV            Põhiplaadil ADC-ga mõõdetud V+ sisendpinge (mV).
+external_selected     1 = põhiplaadi ümberlülitusskeem valis välise toite.
+ichg_limit_mA         Varasema logivormingu laadimisvoolupiir (mA).
+iin_limit_mA          Varasema logivormingu sisendvoolupiir (mA).
+ichg_reg_mA           BQ25690 ICHG registrist tagasi loetud voolupiir (mA).
+ichg_expected_mA      Püsivara soovitud laadimisvoolupiir (mA).
+ichg_match            1 = tagasilugemine võrdub soovitud piiriga;
+                      0 = ei võrdu; NA = võrdlust ei tehtud.
+ichg_override         1 = registrisse kirjutatud ICHG piir asendab
+                      riistvaralise voolupiiri seadistuse.
+iin_reg_mA            BQ25690 IINDPM registrist tagasi loetud piir (mA).
+vreg_reg_mV           BQ25690 VREG registrist tagasi loetud laadimispinge (mV).
+battery_safe          1 = akuandmed vastavad püsivara laadimistingimustele;
+                      0 = laadimine on akuandmete põhjal keelatud.
+vbat_mV               Akupaki kogupinge aku andmeliinilt (mV).
+cell1_mV              Esimese elemendi pinge aku andmeliinilt (mV).
+cell2_mV              Teise elemendi pinge aku andmeliinilt (mV).
+cell3_mV              Kolmanda elemendi pinge aku andmeliinilt (mV).
+cell4_mV              Neljanda elemendi pinge aku andmeliinilt (mV).
+cell5_mV              Viienda elemendi pinge aku andmeliinilt (mV).
+cell_temp_deciC       Akupaki temperatuur kümnendikkraadides (238 = 23,8 °C).
+iindpm                1 = laadija piirab voolu sisendvoolu piiri tõttu.
+vindpm                1 = laadija piirab voolu sisendpinge languse tõttu.
+thermal_reg           1 = laadija IC termoregulatsioon piirab laadimist.
+fault                 BQ25690 vearegistri väärtus kuueteistkümnendsüsteemis.
+tshut                 1 = laadija termiline väljalülitus.
+ibat_measured_mA      ACS711 abil mõõdetud aku laadimisvool (mA).
+acs_adc               Nano A0 ADC 64 näidu keskmine (ADC ühikutes).
+acs_zero_adc          ACS711 algse nullpunkti ADC väärtus.
