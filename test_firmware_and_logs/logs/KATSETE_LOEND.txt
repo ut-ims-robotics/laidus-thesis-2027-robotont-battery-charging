@@ -13,6 +13,9 @@ charger-COM8-20260930-113838.log      vent           ei
 charger-COM8-20261001-114802.log      vent           ei
 charger-COM8-20261103-195545.log      radikas peal   jah
 charger-COM8-20261104-115521.log      radikas peal   jah
+charger-COM8-20261222-220423.log      puudus         jah
+
+2026-12-22 jahutuseta katses oli laadimisvoolupiir 2,5 A.
 
 PÕHIPLAAT (alamkaust pohiplaat/)
 ------------------------------
